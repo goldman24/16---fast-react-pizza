@@ -15,7 +15,9 @@ function Home() {
         </span>
       </h1>
       {username === "" ? (
-        <CreateUser />
+        <p className="mb-4 text-sm text-stone-600 md:text-base">
+          👋 Welcome! Please start by telling us your name:
+        </p>
       ) : (
         <Button to="/menu" type="primary">
           Start ordering

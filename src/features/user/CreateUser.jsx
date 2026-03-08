@@ -18,24 +18,27 @@ function CreateUser() {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <p className="mb-4 text-sm text-stone-600 md:text-base">
-        👋 Welcome! Please start by telling us your name:
-      </p>
-
+    <form onSubmit={handleSubmit} className="relative">
       <input
         type="text"
         placeholder="Your full name"
         value={username}
         onChange={(e) => setUsername(e.target.value)}
-        className="input mb-8 w-72"
+        className="w-28 rounded-full bg-stone-100 px-4 py-2 pr-16 text-sm transition-all duration-300 placeholder:text-stone-500 focus:ring focus:ring-stone-500/50 focus:outline-none sm:w-64 sm:focus:w-72"
       />
 
-      {username !== "" && (
+      {/* {username !== "" && (
         <div>
-          <Button type="primary">Start ordering</Button>
+        <Button type="primary">Start ordering</Button>
         </div>
-      )}
+        )} */}
+      <span className="absolute inset-y-0 right-0 flex items-center">
+        <Button
+          type="small"
+        >
+          Submit
+        </Button>
+      </span>
     </form>
   );
 }
