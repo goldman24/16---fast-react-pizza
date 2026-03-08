@@ -14,7 +14,7 @@ function Header() {
         Fast React Pizza Co.
       </Link>
 
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-3">
         <SearchOrder />
         {username === "" ? <CreateUser /> : <Username />}
       </div>

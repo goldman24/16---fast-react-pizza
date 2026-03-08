@@ -18,7 +18,7 @@ function SearchOrder() {
     //elvileg ha az inputot form-ba wrappeljuk akkor az enter egybol mukodik
     <form onSubmit={handleSubmit}>
       <input
-        className="w-28 rounded-full bg-stone-100 px-4 py-2 text-sm transition-all duration-300 placeholder:text-stone-500 focus:ring focus:ring-stone-500/50 focus:outline-none sm:w-64 sm:focus:w-72"
+        className="w-35 rounded-full bg-stone-100 px-4 py-2 text-sm transition-all duration-300 placeholder:text-stone-500 focus:w-40 focus:ring focus:ring-stone-500/50 focus:outline-none sm:w-64 sm:focus:w-72"
         placeholder="Search order #"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
